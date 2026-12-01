@@ -873,6 +873,18 @@
       ]
     },
     {
+      "name": "3D模型资源",
+      "nav": [
+        {
+          "icon": "https://www.sloyd.ai/favicon.ico",
+          "name": "Sloyd",
+          "abbreviation": "无限基于文本或图片的 AI 3D创作.",
+          "link": "https://www.sloyd.ai/"
+        }
+
+      ]
+    },
+    {
       "name": "书籍",
       "nav": [
         {
